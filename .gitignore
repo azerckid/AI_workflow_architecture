@@ -22,3 +22,6 @@ wheels/
 
 # LangGraph API
 .langgraph_api/
+
+# Agent
+.agent
